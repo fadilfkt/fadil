@@ -1,2 +1,9 @@
-# fadil
-Structured Web &amp; API VAPT methodology, OWASP Top 10 security checklists, and sanitized penetration testing reports with CVSS v3.1 scoring and remediation steps.
+# QA and Security Test Automation
+
+Playwright and TypeScript tests for a demo web shop and public APIs.
+
+## What the tests cover
+
+- **UI:** login, inventory, cart, checkout and navigation
+- **Security:** access control, XSS and SQL injection input handling, HTTP headers, cookies and browser storage
+- **API:** authentication, product catalogue, create/read/update/delete and negative tests
