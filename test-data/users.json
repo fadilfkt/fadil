@@ -1,0 +1,42 @@
+{
+  "standard": { "username": "standard_user", "password": "secret_sauce" },
+  "locked": { "username": "locked_out_user", "password": "secret_sauce" },
+  "performance": { "username": "performance_glitch_user", "password": "secret_sauce" },
+  "invalidLogins": [
+    {
+      "id": "UI-LOGIN-02",
+      "name": "valid username with wrong password",
+      "username": "standard_user",
+      "password": "wrong_password",
+      "error": "Username and password do not match any user in this service"
+    },
+    {
+      "id": "UI-LOGIN-03",
+      "name": "unknown username",
+      "username": "nobody_user",
+      "password": "secret_sauce",
+      "error": "Username and password do not match any user in this service"
+    },
+    {
+      "id": "UI-LOGIN-04",
+      "name": "empty username",
+      "username": "",
+      "password": "secret_sauce",
+      "error": "Username is required"
+    },
+    {
+      "id": "UI-LOGIN-05",
+      "name": "empty password",
+      "username": "standard_user",
+      "password": "",
+      "error": "Password is required"
+    },
+    {
+      "id": "UI-LOGIN-06",
+      "name": "both fields empty",
+      "username": "",
+      "password": "",
+      "error": "Username is required"
+    }
+  ]
+}

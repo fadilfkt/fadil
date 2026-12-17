@@ -1,0 +1,12 @@
+{
+  "defaultCustomer": { "firstName": "Fadil", "lastName": "KT", "postalCode": "673001" },
+  "validCustomers": [
+    { "id": "UI-CHK-09", "name": "plain ASCII customer", "firstName": "Fadil", "lastName": "KT", "postalCode": "673001" },
+    { "id": "UI-CHK-10", "name": "unicode name and alphanumeric postcode", "firstName": "Zoë", "lastName": "O'Brien-Smith", "postalCode": "SW1A 1AA" }
+  ],
+  "invalidCustomers": [
+    { "id": "UI-CHK-03", "name": "missing first name", "firstName": "", "lastName": "KT", "postalCode": "673001", "error": "First Name is required" },
+    { "id": "UI-CHK-04", "name": "missing last name", "firstName": "Fadil", "lastName": "", "postalCode": "673001", "error": "Last Name is required" },
+    { "id": "UI-CHK-05", "name": "missing postal code", "firstName": "Fadil", "lastName": "KT", "postalCode": "", "error": "Postal Code is required" }
+  ]
+}

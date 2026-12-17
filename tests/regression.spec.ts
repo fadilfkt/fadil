@@ -1,17 +1,17 @@
-import { test as uiTest, expect as uiExpect } from './qa-security-automation-framework/fixtures/ui.fixtures';
-import { test as apiTest, expect as apiExpect } from './qa-security-automation-framework/fixtures/api.fixtures';
-import usersData from './qa-security-automation-framework/test-data/users.json';
-import productsData from './qa-security-automation-framework/test-data/products.json';
-import checkoutDataValue from './qa-security-automation-framework/test-data/checkout.json';
-import payloadsData from './qa-security-automation-framework/test-data/payloads.json';
-import { formatPrice as formatPriceValue, round2 as round2Value, sum as sumValues } from './qa-security-automation-framework/utils/helpers';
-import { ENV as envConfig } from './qa-security-automation-framework/utils/env';
+import { test as uiTest, expect as uiExpect } from '../fixtures/ui.fixtures';
+import { test as apiTest, expect as apiExpect } from '../fixtures/api.fixtures';
+import usersData from '../test-data/users.json';
+import productsData from '../test-data/products.json';
+import checkoutDataValue from '../test-data/checkout.json';
+import payloadsData from '../test-data/payloads.json';
+import { formatPrice as formatPriceValue, round2 as round2Value, sum as sumValues } from '../utils/helpers';
+import { ENV as envConfig } from '../utils/env';
 import {
   auditSecurityHeaders as auditSecurityHeadersValue,
   findLeaks as findLeaksValue,
   recordFindings as recordFindingsValue,
-} from './qa-security-automation-framework/utils/security';
-import type { Finding } from './qa-security-automation-framework/utils/security';
+} from '../utils/security';
+import type { Finding } from '../utils/security';
 import {
   commentSchema as commentSchemaValue,
   currentUserSchema as currentUserSchemaValue,
@@ -21,7 +21,7 @@ import {
   productSchema as productSchemaValue,
   tokenSchema as tokenSchemaValue,
   userSchema as userSchemaValue,
-} from './qa-security-automation-framework/utils/schemas';
+} from '../utils/schemas';
 
 {
   const test = uiTest;

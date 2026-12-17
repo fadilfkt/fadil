@@ -1,0 +1,35 @@
+{
+  "name": "qa-security-automation-framework",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript framework combining UI, API and security tests with Page Object Model and GitHub Actions CI",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --project=ui-chromium --project=ui-firefox --project=ui-webkit",
+    "test:ui:chromium": "playwright test --project=ui-chromium",
+    "test:smoke": "playwright test --project=ui-chromium --grep @smoke",
+    "test:api": "playwright test --project=api",
+    "test:security": "playwright test --project=security",
+    "test:security:strict": "cross-env STRICT_SECURITY=true playwright test --project=security",
+    "test:offline": "cross-env OFFLINE=true playwright test --project=api && cross-env OFFLINE=true playwright test --project=security --grep \"SEC-HDR|SEC-ERR-01\"",
+    "test:headed": "playwright test --project=ui-chromium --headed",
+    "test:debug": "playwright test --project=ui-chromium --debug",
+    "mock": "node tools/mock-server.mjs",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "browsers": "playwright install --with-deps"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "cross-env": "^7.0.3",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.6.0"
+  }
+}

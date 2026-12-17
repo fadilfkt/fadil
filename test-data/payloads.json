@@ -1,0 +1,13 @@
+{
+  "xss": [
+    { "id": "SEC-XSS-01", "name": "script tag", "payload": "<script>window.__xss=1</script>" },
+    { "id": "SEC-XSS-02", "name": "attribute breakout with img onerror", "payload": "\"><img src=x onerror=window.__xss=1>" },
+    { "id": "SEC-XSS-03", "name": "img onerror alert", "payload": "<img src=x onerror=alert('xss')>" }
+  ],
+  "sqli": [
+    { "id": "SEC-SQLI-01", "name": "classic tautology", "payload": "' OR '1'='1" },
+    { "id": "SEC-SQLI-02", "name": "comment truncation", "payload": "admin'--" },
+    { "id": "SEC-SQLI-03", "name": "numeric tautology with comment", "payload": "' OR 1=1--" },
+    { "id": "SEC-SQLI-04", "name": "double-quote tautology", "payload": "\" OR \"\"=\"" }
+  ]
+}
